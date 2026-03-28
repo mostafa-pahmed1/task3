@@ -198,10 +198,10 @@ class _CartState extends State<Cart> {
                       fontSize: 20,
                     ),
                   ),
-                  SizedBox(width: 185),
+                  Spacer(),
                   if (data[0].count > 0 || data[1].count > 0)
                     Text(
-                      "\$ ${(data[0].count * 20.99) + (data[1].count * 27.12)}",
+                      "\$ ${((data[0].count * 20.99) + (data[1].count * 27.12)).toStringAsFixed(2)}",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                         fontSize: 20,
@@ -235,7 +235,7 @@ class _CartState extends State<Cart> {
                     ),
                   ),
                 ),
-                SizedBox(width: 200),
+                Spacer(),
                 Text(
                   "\$ 0.00",
                   style: TextStyle(
@@ -261,7 +261,7 @@ class _CartState extends State<Cart> {
                     ),
                   ),
                 ),
-                SizedBox(width: 160),
+                Spacer(),
                 Text(
                   "\$ 30",
                   style: TextStyle(
@@ -288,9 +288,9 @@ class _CartState extends State<Cart> {
                     ),
                   ),
                 ),
-                SizedBox(width: 225),
+                Spacer(),
                 Text(
-                  "\$ ${((data[0].count * 20.99) + (data[1].count * 27.12)) + 30.00}",
+                  "\$ ${(((data[0].count * 20.99) + (data[1].count * 27.12)) + 30.00).toStringAsFixed(2)}",
                   style: TextStyle(
                     fontWeight: FontWeight.w600,
                     fontSize: 20,
@@ -303,7 +303,7 @@ class _CartState extends State<Cart> {
           Padding(
             padding: const EdgeInsets.only(top: 32.0, left: 21.0),
             child: SizedBox(
-              width: 341, 
+              width: 341,
               height: 54,
               child: MaterialButton(
                 onPressed: () {},
@@ -312,7 +312,7 @@ class _CartState extends State<Cart> {
                   borderRadius: BorderRadius.circular(9.0),
                 ),
                 child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center, 
+                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
                       "Go To Checkout",
@@ -322,7 +322,7 @@ class _CartState extends State<Cart> {
                         fontWeight: FontWeight.w500,
                       ),
                     ),
-                    SizedBox(width: 8), 
+                    SizedBox(width: 8),
                     Icon(Icons.arrow_forward, color: Colors.white),
                   ],
                 ),
